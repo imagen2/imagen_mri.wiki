@@ -4,7 +4,7 @@ We discuss software infrastructure for acquisition of MRI data in the Imagen pro
 
 ### Workflow summary for follow-up 3 (FU3)
 
-Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP file containing DICOM files under folder `ImageData`, and behavioural and physiological recording files under `AdditionalData`. We expect a single DICOM series for each planned sequence, with the exception of `Localizer` which can be repeated in case data are acquired in multiple sessions.
+Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP file containing DICOM files under folder `ImageData`, and behavioural and physiological recording files under `AdditionalData`. We expect a single DICOM series for each planned sequence, with the exception of the _Localizer_ sequence which can be repeated in case data are acquired in multiple sessions.
 
 ### Workflow summary for follow-up 2 (FU2)
 
