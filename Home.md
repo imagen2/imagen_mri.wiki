@@ -12,7 +12,7 @@ Data were uploaded via SFTP, with no sanity check, generating lots of initial er
 
 ### Workflow summary for baseline (BL)
 
-The project used the nice infrastructure from [SCITO]() that we were unfortunately unable to reconduct for FU2 for lack of sufficient funding.
+The project used the nice infrastructure from _SCITO_ that we were unfortunately unable to reconduct for FU2.
 
 ## Anoymization
 
